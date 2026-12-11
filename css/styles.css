@@ -1198,7 +1198,7 @@ input:focus, select:focus, textarea:focus {
   .highlight-card { max-width: 480px; margin-inline: auto; width: 100%; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .grid-2, .grid-3 { grid-template-columns: 1fr; }
-  .hero__content { padding: 4.5rem 0 8rem; }
+  .hero__content { padding: 1.5rem 0 5rem; }
   .event-card { grid-template-columns: 84px 1fr; }
   .event-card .event-card__cta { grid-column: 1 / -1; }
   .form-grid { grid-template-columns: 1fr; }
