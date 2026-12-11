@@ -238,20 +238,30 @@ ul { list-style: none; }
   background: var(--navy);
 }
 
-/* The team photo shown in full below the logo */
-.hero__photo-wrap {
-  position: relative;
-  z-index: 2;
+/* Logo centred on top; headline left, team photo right */
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 2.8rem;
+  align-items: center;
+  padding: 2.2rem 0 5.5rem;
 }
+
+.hero__media { margin: 0; }
 
 .hero__photo {
   display: block;
   width: 100%;
-  max-width: 42rem;
-  margin: 2rem auto 0;
   border-radius: var(--radius);
   border: 1px solid rgba(255,255,255,.25);
   box-shadow: var(--shadow-md);
+}
+
+.hero__photo-caption {
+  margin-top: .55rem;
+  font-size: .8rem;
+  color: #C9D4E6;
+  text-align: center;
 }
 
 /* Logo shown first, centred above the headline */
@@ -265,10 +275,10 @@ ul { list-style: none; }
 .hero__logo {
   display: block;
   margin-inline: auto;
-  width: 460px;
-  max-width: 80%;
+  width: 400px;
+  max-width: 82%;
   background: #fff;
-  padding: .9rem 1.2rem;
+  padding: .8rem 1.1rem;
   border-radius: 14px;
   box-shadow: var(--shadow-md);
 }
@@ -276,9 +286,6 @@ ul { list-style: none; }
 .hero__content {
   position: relative;
   z-index: 2;
-  padding: 2rem 0 5.5rem;
-  max-width: 44rem;
-  align-self: flex-start;
 }
 
 .hero__tag {
@@ -1162,6 +1169,11 @@ input:focus, select:focus, textarea:focus {
    Responsive
    ============================================================ */
 @media (max-width: 1020px) {
+  .hero__grid { grid-template-columns: 1fr; gap: 2rem; padding-bottom: 5.5rem; }
+  .hero__content { text-align: center; }
+  .hero__text { margin-inline: auto; }
+  .hero__actions { justify-content: center; }
+  .hero__media { max-width: 32rem; margin-inline: auto; }
   .partners-grid { grid-template-columns: repeat(3, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
