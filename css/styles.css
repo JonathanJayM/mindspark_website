@@ -597,6 +597,19 @@ ul { list-style: none; }
   font-weight: 700;
 }
 
+.partner-slot--named {
+  flex-direction: column;
+  gap: .45rem;
+}
+
+.partner-slot__name {
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
 /* ---------- CTA banner ---------- */
 .cta-banner {
   background: linear-gradient(115deg, var(--navy) 55%, var(--burgundy));
