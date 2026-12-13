@@ -217,20 +217,44 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ----------------------------------------------------------
-     9. Demo contact-form handler (Formspree-ready)
-        Replace the form's action with your Formspree/Web3Forms
-        endpoint and remove this block — the browser will then
-        submit it natively.
+     9. Contact-form submission via FormSubmit
+        Forms carry data-formsubmit and post to formsubmit.co,
+        which emails the submissions to the club address.
      ---------------------------------------------------------- */
-  document.querySelectorAll('form[data-demo]').forEach(form => {
-    form.addEventListener('submit', e => {
+  document.querySelectorAll('form[data-formsubmit]').forEach(form => {
+    form.addEventListener('submit', async e => {
       e.preventDefault();
-      const ok = form.querySelector('.form-success');
-      if (ok) {
-        ok.hidden = false;
-        ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      const btn = form.querySelector('button[type="submit"]');
+      const ok = form.querySelector('[data-success]');
+      const bad = form.querySelector('[data-error]');
+      if (btn) btn.disabled = true;
+      if (ok) ok.hidden = true;
+      if (bad) bad.hidden = true;
+
+      // Honeypot: bots fill the hidden _honey field. Pretend it worked,
+      // but send nothing.
+      if (form.querySelector('[name="_honey"]').value !== '') {
+        if (ok) { ok.hidden = false; ok.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        form.reset();
+        if (btn) btn.disabled = false;
+        return;
       }
-      form.reset();
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (!res.ok) throw new Error('Submission failed');
+        if (ok) { ok.hidden = false; ok.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        form.reset();
+      } catch (err) {
+        if (bad) { bad.hidden = false; bad.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      } finally {
+        if (btn) btn.disabled = false;
+      }
     });
   });
 });

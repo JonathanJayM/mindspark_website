@@ -117,13 +117,16 @@
             </div>
             <div class="form-shell__body">
               <!--
-                FORMSPREE / WEB3FORMS SETUP:
-                1. Create a free form at https://formspree.io (or https://web3forms.com)
-                2. Replace the form's action below with your form endpoint,
-                   e.g. action="https://formspree.io/f/abcd1234"
-                3. Delete the data-demo attribute so the browser submits natively.
+                FORM DELIVERY (FormSubmit):
+                Submissions are emailed to mindsparkchessacademy@gmail.com.
+                The FIRST submission triggers an activation email to that address —
+                click the link in it once and the form works from then on.
+                See https://formsubmit.co for details.
               -->
-              <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-demo>
+              <form action="https://formsubmit.co/mindsparkchessacademy@gmail.com" method="POST" data-formsubmit>
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <input type="hidden" name="_subject" value="New enquiry from the MindSpark website">
+                <input type="hidden" name="_captcha" value="false">
                 <div class="form-grid">
                   <div class="form-group">
                     <label for="c-name">Your name</label>
@@ -152,7 +155,8 @@
                 <div class="hero__actions mt-1">
                   <button type="submit" class="btn btn--navy">Send Message</button>
                 </div>
-                <p class="form-note mt-1" hidden data-success>Thank you! Your message has been captured. In the live version, connect this form to your free Formspree or Web3Forms endpoint (instructions are in the HTML comment above the form).</p>
+                <p class="form-note mt-1" hidden data-success>Thank you! Your message has been sent — we will reply to your email soon. If your matter is urgent, please also phone us.</p>
+                <p class="form-note mt-1" hidden data-error>Sorry — something went wrong and the message was not sent. Please email us directly at mindsparkchessacademy@gmail.com.</p>
               </form>
             </div>
           </div>

@@ -19,6 +19,20 @@ how to get involved.
 Plain HTML/CSS/JS — no build step. Open any page in a browser, or serve the
 folder with any static file server.
 
+## Contact forms
+
+The enquiry forms on `contact.html` and `get-involved.html` send email via
+[FormSubmit](https://formsubmit.co) to `mindsparkchessacademy@gmail.com`.
+Submission is handled by `js/main.js` (section 9), which posts the form with
+`fetch` and shows the styled success/error note.
+
+- **First-time activation:** submit the contact form once — FormSubmit emails
+  an activation link to the club address. Click it once; the form then works
+  permanently.
+- **Spam protection:** each form has a hidden `_honey` honeypot field that bots
+  fill but humans never see. reCAPTCHA is disabled (`_captcha=false`) to keep
+  the form friction-free; add it back if spam ever becomes a problem.
+
 ## Image credits
 
 Stock photographs are used as temporary stand-ins for the club's own photos.
