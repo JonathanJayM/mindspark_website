@@ -481,6 +481,9 @@ ul { list-style: none; }
 
 .feature-card__img { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; }
 
+/* Variant that shows the whole image uncropped — for tall images like the Arusha results poster */
+.feature-card__img--full { aspect-ratio: auto; object-fit: contain; background: #fff; }
+
 .feature-card__body { padding: 1.5rem 1.6rem 1.7rem; display: flex; flex-direction: column; flex: 1; }
 .feature-card__body p { color: var(--muted); font-size: .95rem; margin-bottom: 1rem; }
 .feature-card__body .btn { margin-top: auto; align-self: flex-start; }
