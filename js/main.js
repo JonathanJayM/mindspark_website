@@ -111,7 +111,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (gallery && lightbox) {
     const lbImg = lightbox.querySelector('img');
     const lbCaption = lightbox.querySelector('.lightbox__caption');
-    const items = Array.from(gallery.querySelectorAll('.gallery-item'));
+    // Only image tiles join the lightbox — video tiles play in place with their own controls
+    const items = Array.from(gallery.querySelectorAll('.gallery-item'))
+      .filter(fig => fig.querySelector('img'));
     let current = 0;
 
     const openAt = index => {

@@ -826,10 +826,12 @@ ul { list-style: none; }
 .gallery-item:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
 .gallery-item.hide { display: none; }
 
-.gallery-item img {
+.gallery-item img,
+.gallery-item video {
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
+  display: block;
 }
 
 .gallery-item figcaption {
