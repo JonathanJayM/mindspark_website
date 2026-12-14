@@ -614,6 +614,45 @@ ul { list-style: none; }
   letter-spacing: .04em;
 }
 
+/* ---------- Mentorship corner ---------- */
+.video-slot {
+  background: var(--card);
+  border: 2px dashed #CFC9BB;
+  border-radius: var(--radius);
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  text-align: center;
+  color: var(--muted);
+  max-width: 52rem;
+  margin-inline: auto;
+  padding: 2rem;
+}
+
+.video-slot__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+
+.moral-box {
+  border-left: 4px solid var(--burgundy);
+  background: #F7F3EC;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: .7rem .9rem;
+  font-size: .92rem;
+  color: var(--ink);
+}
+
 /* ---------- CTA banner ---------- */
 .cta-banner {
   background: linear-gradient(115deg, var(--navy) 55%, var(--burgundy));
