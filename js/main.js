@@ -185,8 +185,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (modal) {
     const openModal = id => {
-      const m = document.getElementById(id);
-      if (m) { m.classList.add('open'); document.body.style.overflow = 'hidden'; }
+      // Show the overlay, then display only the requested article panel.
+      modal.classList.add('open');
+      modal.querySelectorAll('.modal__panel').forEach(p => {
+        p.classList.toggle('open', p.id === id);
+      });
+      document.body.style.overflow = 'hidden';
     };
     const closeModal = () => {
       modal.classList.remove('open');

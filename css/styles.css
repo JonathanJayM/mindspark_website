@@ -1154,7 +1154,10 @@ input:focus, select:focus, textarea:focus {
 
 .modal.open { display: flex; }
 
+.modal__panel.open { display: block; }
+
 .modal__panel {
+  display: none;
   background: var(--card);
   border-radius: var(--radius);
   max-width: 680px;
