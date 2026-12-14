@@ -1456,3 +1456,31 @@ body.search-open { overflow: hidden; }
   .search-overlay { padding-top: 8vh; }
   .search-toggle { width: 34px; height: 34px; }
 }
+
+/* The text label is only shown in the mobile menu; on desktop the
+   button is just the round magnifier icon. */
+.search-toggle__label { display: none; }
+
+/* On phones the hamburger menu is a vertical list. The flex "order"
+   rule moves the search row above "Home", and the button is styled
+   as a full-width pill so it reads as a search bar. */
+@media (max-width: 860px) {
+  .main-nav .nav-search {
+    order: -1;
+    padding: .5rem .4rem .7rem;
+  }
+  .main-nav .search-toggle {
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: flex-start;
+    gap: .6rem;
+    padding: .7rem 1rem;
+    border-radius: 999px;
+    font: inherit;
+    font-size: .95rem;
+    color: var(--muted);
+    background: var(--bg);
+  }
+  .main-nav .search-toggle__label { display: inline; }
+}
