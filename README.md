@@ -19,6 +19,15 @@ how to get involved.
 Plain HTML/CSS/JS — no build step. Open any page in a browser, or serve the
 folder with any static file server.
 
+## Search
+
+Every page has a magnifier button in the menu bar (or press `/`). The search
+lives entirely in `js/search.js`: on a visitor's first search it fetches each
+page listed in `PAGES` at the top of that file, strips the HTML to plain text,
+and matches the query against it. Results appear in a popup with a snippet;
+nothing is sent to any server. If a new page is added to the site, add it to
+the `PAGES` list in `js/search.js` so it becomes searchable.
+
 ## Contact forms
 
 The enquiry forms on `contact.html` and `get-involved.html` send email via
