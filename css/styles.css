@@ -566,13 +566,13 @@ ul { list-style: none; }
 .partners-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  gap: 1.2rem;
+  gap: .8rem;
 }
 
 .partner-slot--logo img,
 .partner-slot--named img {
-  max-width: 85%;
-  max-height: 86px;
+  max-width: 78%;
+  max-height: 52px;
   object-fit: contain;
 }
 
@@ -580,14 +580,14 @@ ul { list-style: none; }
   background: var(--card);
   border: 1px dashed #CFC9BB;
   border-radius: var(--radius-sm);
-  min-height: 110px;
+  min-height: 72px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 1rem;
+  padding: .5rem .7rem;
   color: var(--muted);
-  font-size: .82rem;
+  font-size: .78rem;
   font-weight: 600;
   letter-spacing: .04em;
   text-transform: uppercase;
@@ -596,18 +596,18 @@ ul { list-style: none; }
 .partner-slot--name {
   border-style: solid;
   color: var(--ink);
-  font-size: .88rem;
+  font-size: .8rem;
   font-weight: 700;
 }
 
 .partner-slot--named {
   flex-direction: column;
-  gap: .45rem;
+  gap: .3rem;
 }
 
 .partner-slot__name {
   color: var(--ink);
-  font-size: .82rem;
+  font-size: .76rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .04em;
