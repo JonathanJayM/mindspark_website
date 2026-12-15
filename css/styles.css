@@ -570,14 +570,14 @@ ul { list-style: none; }
 }
 
 .partner-slot--logo img {
-  max-width: 92%;
-  max-height: 62px;
+  max-width: 96%;
+  max-height: 76px;
   object-fit: contain;
 }
 
 .partner-slot--named img {
-  max-width: 78%;
-  max-height: 48px;
+  max-width: 88%;
+  max-height: 64px;
   object-fit: contain;
 }
 
@@ -585,12 +585,12 @@ ul { list-style: none; }
   background: var(--card);
   border: 1px dashed #CFC9BB;
   border-radius: var(--radius-sm);
-  min-height: 72px;
+  min-height: 88px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: .5rem .7rem;
+  padding: .6rem .8rem;
   color: var(--muted);
   font-size: .78rem;
   font-weight: 600;
