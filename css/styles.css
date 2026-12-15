@@ -569,10 +569,15 @@ ul { list-style: none; }
   gap: .8rem;
 }
 
-.partner-slot--logo img,
+.partner-slot--logo img {
+  max-width: 92%;
+  max-height: 62px;
+  object-fit: contain;
+}
+
 .partner-slot--named img {
   max-width: 78%;
-  max-height: 52px;
+  max-height: 48px;
   object-fit: contain;
 }
 
