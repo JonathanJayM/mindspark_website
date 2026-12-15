@@ -22,6 +22,10 @@ remain in use at launch.
 | images/scrabble/gallery-5.jpg | [Flickr — "Scrabble Tiles" (rack)](https://www.flickr.com/photo.gne?id=1363094685) | CC BY |
 | images/scrabble/gallery-6.jpg | [Flickr — letter tiles "THE C WORD"](https://www.flickr.com/photo.gne?id=22728845833) | CC BY |
 | images/scrabble/news-3.jpg | [Flickr — "Triple Letter Score" (CREATE)](https://www.flickr.com/photo.gne?id=6049358635) | CC BY-ND (used unmodified; no derivatives made) |
+| images/role-models/phiona-mutesi.jpg | [Wikimedia Commons — Phiona Mutesi 2013](https://commons.wikimedia.org/wiki/File:Phiona_Mutesi_2013.jpg) by aphrodite-in-nyc | CC BY 2.0 |
+| images/role-models/eliud-kipchoge.jpg | [Wikimedia Commons — Eliud Kipchoge (KEN) 2015](https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_(KEN)_2015.jpg) by Denis Barthel | CC BY-SA 4.0 |
+| images/role-models/wangari-maathai.jpg | [Wikimedia Commons — Wangari Matthai 2001 (cropped)](https://commons.wikimedia.org/wiki/File:Wangari_Matthai_2001_(cropped).jpg) by Kingkongphoto & www.celebrity-photos.com | CC BY-SA 2.0 |
+| images/role-models/nelson-mandela.jpg | [Wikimedia Commons — Nelson Mandela-2008 (edit) (cropped)](https://commons.wikimedia.org/wiki/File:Nelson_Mandela-2008_(edit)_(cropped).jpg) by South Africa The Good News | CC BY 2.0 |
 
 Not replaced (kept as placeholders, by design):
 
