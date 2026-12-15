@@ -23,6 +23,7 @@
     { file: 'events.html',          name: 'Events' },
     { file: 'impact-gallery.html',  name: 'Impact & Gallery' },
     { file: 'mentorship.html',      name: 'Mentorship' },
+    { file: 'welfare.html',         name: 'Welfare' },
     { file: 'get-involved.html',    name: 'Get Involved' },
     { file: 'contact.html',         name: 'Contact' }
   ];
